@@ -4,11 +4,18 @@ Gold ingots are the currency on Townyhavens. Unlike other servers, the currency 
 ## Obtaining Gold
 There are three ways to obtain gold on TownyHavens.
 
-### Mining
-Gold can be found while mining underground. The rarity of gold is equal to vanilla Minecraft, making a rarer resource.
-
 ### Voting
-Every 24 hours, each player can vote for TownyHavens up to 4 times. With each vote, you receive 8 gold. 
+Every 24 hours, each player can vote for TownyHavens up to 4 times. With each vote, you receive 14 gold. 
+
+### Mining
+Gold can be found while mining underground. In most areas, the rarity of gold is equal to vanilla Minecraft. However, gold ore is significantly increased around these areas:
+
+<p align="center">
+  <img src="https://i1.wp.com/earth.motfe.net/wp-content/uploads/2020/01/Gold.png?resize=768%2C384&ssl=1">
+</p>
+<p align="center">
+  <em>Locations based on real-life Gold deposits</em>
+</p>
 
 ### Trading
 Since gold is seen as the most valuable material on TownyHavens, players may wish to trade other valuable items in exchange. Be careful however, scamming is not punishable.
