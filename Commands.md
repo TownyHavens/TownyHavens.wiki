@@ -53,6 +53,7 @@
 
 /t ? - Shows the town help page
 
+## Plot Commands
 /plot claim - Resident command to personally claims a plot that are for sale.
 
 /plot {forsale/notforsale} {$} - Set a plot for sale.
