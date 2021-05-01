@@ -19,9 +19,9 @@ If a nation defeats a town that it does not own, it has an option to occupy the 
 A Revlot Siege occurs when a town revolts against its occupier. This happens when a town wants to free itself from occupation. You will not need to prepare gold per the town's plots, but you must still place a banner outside of the town in order to begin the siege. If the defending nation succeeds, it may plunder the town.
 
 ## Peaceful Towns
-As a mayor, declare your town to be peaceful using '/t toggle peaceful'. The status will be confirmed in 5 days (1 day if the town is new). Once confirmed, the town becomes immune to sieges, taxes, & nationality-spawn-restrictions. PVP is locked off, and it gets a public /t spawn (if it didn't have one already). Nation choice is more restricted: the town can only choose a nation which has a 'guardian town' within 75 chunks. A town qualifies as a guardian town if it has 30 plots or more and is not peaceful. Peaceful Town residents cannot receive nation-military ranks and are afflicted by 'war allergy' if they enter a siege zone.
+As a mayor, declare your town to be peaceful using '/t toggle peaceful'. The status will be confirmed in 5 days (1 day if the town is new). Once confirmed, the town becomes immune to sieges, taxes, & nationality-based spawn restrictions. PVP is locked off, and it gets a public /t spawn (if it didn't have one already). Peaceful town residents cannot receive nation-military ranks and are afflicted by 'war allergy' if they enter a siege zone.
 
-**NOTE: A nation's capital town can NOT be peaceful. If a town is peaceful and is the capital of a nation, it will be automatically deleted due to the guardian town system at the start of the towny day.**
+Nation choice is more restricted: the town can only choose a nation which has a 'guardian town' within 75 chunks. A town qualifies as a guardian town if it has 30 plots or more and is not peaceful. **Peaceful Nations** can exist when all towns in the nation are peaceful. However, these towns will still be linked to guardian towns.
 
 # Winning a Siege
 
@@ -32,6 +32,8 @@ Sieges are broken up into battle sessions. A battle session lasts for 50 minutes
 
 ### Banner Control 
 Gaining banner control for your side contributes to battle points. This requires you to have a military rank and can be done by remaining close to the siege banner for 7 minutes. If an enemy is also near the banner, you must clear them out before you can take banner control. Once your side has banner control, 10 siege points will be given every 20 seconds per player with banner control.
+
+**NOTE: Certain aspects of sieges have been restricted, including heavy Trap Warfare. Review which battle tactics are allowed in the rule guide on our website.**
 
 ### Killing Players
 Killing enemies within a 150 block radius of the siege banner contributes 150 battle points. Residents of the town and members of the nation with a military rank can contribute to the score. Allies with a military rank can also contribute.
